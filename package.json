@@ -1,0 +1,13 @@
+{
+  "name": "my-first-neo-project",
+  "version": "1.0.0",
+  "private": true,
+  "description": "NeoRide static frontend — served locally for development",
+  "scripts": {
+    "start": "serve public",
+    "dev": "serve public"
+  },
+  "devDependencies": {
+    "serve": "^14.2.4"
+  }
+}
