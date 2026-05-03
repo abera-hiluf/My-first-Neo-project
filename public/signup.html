@@ -20,8 +20,8 @@
       <form id="signup-form">
         <div class="form-group">
           <label>Name</label>
-          <input type="text" id="name" required />
-          <div id="name" class="name"></div>
+          <input type="text" id="signup-name" name="name" required />
+          <div class="name name-hint"></div>
         </div>
 
         <div class="form-group">
@@ -47,16 +47,19 @@
         <button type="submit" class="btn">Sign Up</button>
         <div class="spinner" id="spinner"></div>
 
-        <!-- Google Sign-In Button -->
-        <div id="customGoogleBtn" class="btn">Continue with Google</div>
-
         <div class="login-page">
           <p>Already have an account? <a href="neocode.html">Login</a></p>
         </div>
       </form>
+
+      <!-- Outside <form>: avoids accidental form submit quirks; behaves like OAuth button -->
+      <button type="button" id="customGoogleBtn" class="btn" style="width: 100%; margin-top: 0.75rem;">
+        Continue with Google
+      </button>
     </div>
   </div>
 
+  <script src="js/google-config.js"></script>
   <script src="js/signup.js"></script>
 </body>
 </html>
